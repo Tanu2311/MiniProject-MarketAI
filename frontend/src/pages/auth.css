@@ -1,0 +1,885 @@
+.auth-page {
+  min-height: 100vh; display: flex; justify-content: center; align-items: center;
+  background: #0b0d14; padding: 20px; color: #fff;
+}
+.auth-card {
+  width: 100%; max-width: 430px; padding: 38px; background: #161b27;
+  border: 1px solid #292e3d; border-radius: 16px;
+  box-shadow: 0 15px 45px rgba(0,0,0,.25); box-sizing: border-box;
+}
+.auth-card h1 { color: #ff7900; font-size: 32px; margin: 0 0 8px; }
+.auth-subtitle { color: #94a3b8; margin: 0 0 28px; }
+.auth-card form { display: flex; flex-direction: column; gap: 12px; }
+.auth-card label { color: #cbd5e1; font-size: 14px; margin-top: 8px; }
+.auth-card input {
+  width: 100%; padding: 13px 14px; color: #fff; background: #0f1420;
+  border: 1px solid #303747; border-radius: 8px; outline: none; box-sizing: border-box;
+}
+.auth-card input:focus { border-color: #ff7900; }
+.auth-card button {
+  margin-top: 12px; padding: 13px; background: #ff7900; color: #fff;
+  font-size: 15px; font-weight: 600; border: 0; border-radius: 8px; cursor: pointer;
+}
+.auth-card button:hover { background: #e86a00; }
+.auth-card button:disabled { opacity: .6; cursor: not-allowed; }
+.auth-card .auth-secondary-button { background: transparent; border: 1px solid #3b4558; color: #cbd5e1; }
+.auth-switch { text-align: center; color: #94a3b8; margin-top: 24px; font-size: 14px; }
+.auth-switch a, .auth-forgot-row a { color: #ff7900; text-decoration: none; font-weight: 600; }
+.auth-forgot-row { display: flex; justify-content: flex-end; margin-top: 2px; font-size: 13px; }
+.auth-error, .auth-success { padding: 12px; border-radius: 8px; margin-bottom: 18px; font-size: 14px; }
+.auth-error { background: rgba(239,68,68,.12); border: 1px solid #ef4444; color: #fca5a5; }
+.auth-success { background: rgba(34,197,94,.12); border: 1px solid #22c55e; color: #86efac; }
+.password-hint { color: #94a3b8; font-size: 12px; line-height: 1.5; }
+
+
+/* ===== MARKETAI LOGIN REDESIGN ===== */
+
+.login-screen {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 61% 39%;
+  background: #0c1020;
+  color: #f8fafc;
+  font-family: Inter, sans-serif;
+}
+
+.login-left {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 6.2%;
+  position: relative;
+  z-index: 1;
+}
+
+.login-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: -1px;
+}
+
+.login-brand > span:last-child > span {
+  color: #ff8a35;
+}
+
+.login-brand-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  color: white;
+  background: linear-gradient(135deg, #7657ff, #a18bff);
+  box-shadow: 0 5px 22px rgba(118, 87, 255, .3);
+}
+
+.login-back-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #cbd0e1;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.login-back-link:hover,
+.login-password-heading a:hover,
+.login-register-text a:hover {
+  color: #ff9a52;
+}
+
+.login-form-area {
+  width: 100%;
+  max-width: 490px;
+  margin: auto;
+  padding: 65px 0;
+}
+
+.login-eyebrow {
+  color: #a99aff;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 2px;
+}
+
+.login-heading h1 {
+  margin: 17px 0 10px;
+  color: #fff;
+  font-size: clamp(34px, 4vw, 45px);
+  line-height: 1.15;
+  letter-spacing: -1.8px;
+}
+
+.login-heading p {
+  margin: 0 0 28px;
+  color: #9ca5ba;
+  font-size: 16px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form label,
+.login-password-heading label {
+  margin-bottom: 9px;
+  color: #e7eaf3;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-form > input,
+.login-password-wrap input {
+  width: 100%;
+  height: 54px;
+  padding: 0 17px;
+  box-sizing: border-box;
+  border: 1px solid #343c55;
+  border-radius: 11px;
+  outline: none;
+  background: #151b2e;
+  color: #fff;
+  font-size: 15px;
+  transition: .2s ease;
+}
+
+.login-form input::placeholder {
+  color: #778198;
+}
+
+.login-form input:focus {
+  border-color: #947bff;
+  box-shadow: 0 0 0 3px rgba(148, 123, 255, .12);
+}
+
+.login-password-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.login-password-heading a {
+  margin-bottom: 9px;
+  color: #b3a4ff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-password-wrap {
+  position: relative;
+}
+
+.login-password-wrap input {
+  padding-right: 50px;
+}
+
+.login-eye-button {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  padding: 5px;
+  border: 0;
+  background: transparent;
+  color: #9ca8be;
+  cursor: pointer;
+}
+
+.login-eye-button:hover {
+  color: white;
+}
+
+.login-submit {
+  width: 100%;
+  min-height: 53px;
+  margin-top: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1px solid rgba(255, 255, 255, .2);
+  border-radius: 11px;
+  background: linear-gradient(110deg, #ff7417, #e95b27);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.login-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(255, 116, 23, .25);
+}
+
+.login-submit:disabled {
+  opacity: .65;
+  cursor: not-allowed;
+}
+
+.login-register-text {
+  margin-top: 27px;
+  text-align: center;
+  color: #9ca5ba;
+  font-size: 14px;
+}
+
+.login-register-text a {
+  margin-left: 8px;
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.login-error {
+  margin-bottom: 18px;
+  padding: 12px 14px;
+  border: 1px solid rgba(248, 113, 113, .3);
+  border-radius: 9px;
+  background: rgba(127, 29, 29, .2);
+  color: #fca5a5;
+  font-size: 13px;
+}
+
+.login-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #7f899f;
+  font-size: 12px;
+}
+
+.login-footer div {
+  display: flex;
+  gap: 10px;
+}
+
+.login-footer a {
+  color: #9ca5ba;
+  text-decoration: none;
+}
+
+/* RIGHT VISUAL PANEL */
+
+.login-right {
+  min-height: 100vh;
+  padding: 32px 9%;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(ellipse at 70% 38%, rgba(107, 75, 255, .36), transparent 48%),
+    linear-gradient(145deg, #171431, #211653 60%, #17102f);
+}
+
+.login-panel-label {
+  position: relative;
+  z-index: 2;
+  color: #b8aaff;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 2.2px;
+}
+
+.login-artwork {
+  width: min(340px, 85%);
+  aspect-ratio: 1;
+  margin: auto;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.login-orbit {
+  position: absolute;
+  width: 100%;
+  height: 42%;
+  border: 1px solid rgba(163, 148, 255, .5);
+  border-radius: 50%;
+}
+
+.orbit-one {
+  transform: rotate(0deg);
+}
+
+.orbit-two {
+  transform: rotate(60deg);
+}
+
+.orbit-three {
+  transform: rotate(-60deg);
+}
+
+.login-star {
+  width: 125px;
+  height: 125px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 120px;
+  line-height: 1;
+  text-shadow: 0 0 35px #a58bff;
+  filter: drop-shadow(0 0 22px rgba(144, 115, 255, .9));
+}
+
+.login-orbit-dot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #a99aff;
+  box-shadow: 0 0 16px currentColor;
+}
+
+.dot-one {
+  top: 20%;
+  right: 13%;
+}
+
+.dot-two {
+  top: 36%;
+  left: 5%;
+  background: #53d9f3;
+}
+
+.dot-three {
+  bottom: 17%;
+  left: 17%;
+}
+
+.dot-four {
+  bottom: 37%;
+  right: 7%;
+  width: 7px;
+  height: 7px;
+}
+
+.login-promo-copy {
+  position: relative;
+  z-index: 2;
+  margin-top: auto;
+  padding-bottom: 18px;
+}
+
+.login-promo-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid rgba(185, 169, 255, .3);
+  border-radius: 30px;
+  color: #c7baff;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.login-promo-copy h2 {
+  margin: 24px 0 10px;
+  color: #fff;
+  font-size: clamp(36px, 4vw, 52px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+}
+
+.login-promo-copy p {
+  margin: 0;
+  color: #aaa6c7;
+  font-size: 15px;
+}
+
+.login-panel-glow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  right: -130px;
+  bottom: -170px;
+  border-radius: 50%;
+  background: #7452ff;
+  filter: blur(100px);
+  opacity: .2;
+  pointer-events: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .login-screen {
+    grid-template-columns: 1fr;
+  }
+
+  .login-left {
+    min-height: 100vh;
+    padding: 22px 7%;
+  }
+
+  .login-right {
+    display: none;
+  }
+
+  .login-form-area {
+    max-width: 490px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-left {
+    padding: 20px 22px;
+  }
+
+  .login-brand {
+    font-size: 22px;
+  }
+
+  .login-back-link {
+    font-size: 12px;
+  }
+
+  .login-heading h1 {
+    font-size: 35px;
+  }
+
+  .login-footer {
+    font-size: 11px;
+  }
+}
+
+/* ===== MARKETAI ORIGINAL ORANGE BRAND THEME ===== */
+
+/* Brand: Market orange, AI white */
+.login-brand {
+  color: #ffffff;
+}
+
+.login-brand > span:last-child {
+  color: #ff7900;
+}
+
+.login-brand > span:last-child > span {
+  color: #ffffff;
+}
+
+/* Original Sparkles logo with orange background */
+.login-brand-icon {
+  background: linear-gradient(135deg, #ff7900, #e85a00);
+  color: #ffffff;
+  box-shadow: 0 5px 22px rgba(255, 121, 0, 0.28);
+}
+
+/* Left panel */
+.login-screen {
+  background: #0b0d14;
+}
+
+/* Orange workspace label */
+.login-eyebrow {
+  color: #ff8a35;
+}
+
+/* Orange focus border */
+.login-form input:focus {
+  border-color: #ff7900;
+  box-shadow: 0 0 0 3px rgba(255, 121, 0, 0.12);
+}
+
+/* Orange links */
+.login-password-heading a,
+.login-register-text a {
+  color: #ff8a35;
+}
+
+.login-back-link:hover,
+.login-password-heading a:hover,
+.login-register-text a:hover {
+  color: #ffb16e;
+}
+
+/* Right panel: Black and orange */
+.login-right {
+  background:
+    radial-gradient(
+      ellipse at 65% 38%,
+      rgba(255, 121, 0, 0.27),
+      transparent 48%
+    ),
+    linear-gradient(
+      145deg,
+      #17120e,
+      #29170d 58%,
+      #120e0b
+    );
+}
+
+/* Right panel heading */
+.login-panel-label {
+  color: #ff9a52;
+}
+
+/* Orange orbit rings */
+.login-orbit {
+  border-color: rgba(255, 145, 70, 0.48);
+}
+
+/* Central logo glow */
+.login-star {
+  color: #ff8a35;
+  text-shadow: 0 0 35px #ff7900;
+  filter: drop-shadow(0 0 22px rgba(255, 121, 0, 0.85));
+}
+
+/* Orbit dots */
+.login-orbit-dot {
+  background: #ff8a35;
+  box-shadow: 0 0 16px rgba(255, 121, 0, 0.8);
+}
+
+.dot-two {
+  background: #ffd0a8;
+}
+
+/* Marketing tag */
+.login-promo-tag {
+  border-color: rgba(255, 145, 70, 0.35);
+  color: #ffb16e;
+}
+
+/* Bottom glow */
+.login-panel-glow {
+  background: #ff7900;
+  opacity: 0.22;
+}
+
+/* Orange hover */
+.login-submit:hover {
+  background: linear-gradient(110deg, #ff8c2b, #f26716);
+  box-shadow: 0 10px 28px rgba(255, 116, 23, 0.25);
+}
+
+
+/* ===== FORGOT PASSWORD MARKETAI BRANDING ===== */
+
+.auth-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.auth-brand-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #ff8c2b, #e85a00);
+  box-shadow: 0 5px 20px rgba(255, 121, 0, 0.3);
+}
+
+.auth-card h1.auth-brand {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 750;
+  letter-spacing: -1.2px;
+  line-height: 1;
+}
+
+.auth-brand-market {
+  color: #ff7900;
+}
+
+.auth-brand-ai {
+  color: #ffffff;
+}
+
+.auth-brand-row + .auth-subtitle {
+  margin-top: 8px;
+}
+
+/* Keep the existing orange and black theme */
+.auth-card {
+  background: #161b27;
+  border-color: #292e3d;
+}
+
+.auth-page {
+  background: #0b0d14;
+}
+.marketai-orbit-logo {
+  width: 36px;
+  height: 36px;
+  overflow: visible;
+  fill: #ff8a35;
+}
+
+.marketai-orbit-logo ellipse {
+  fill: none;
+  stroke: rgba(255, 174, 105, 0.75);
+  stroke-width: 0.8;
+}
+
+.marketai-orbit-logo circle {
+  fill: #ff9a52;
+  filter: drop-shadow(0 0 3px #ff7900);
+}
+
+.marketai-orbit-logo .orbit-logo-star {
+  fill: #ff8a35;
+  filter: drop-shadow(0 0 5px #ff7900);
+}
+
+.login-brand-icon,
+.auth-brand-icon {
+  background: linear-gradient(145deg, #29170d, #120e0b);
+  border: 1px solid rgba(255, 121, 0, 0.35);
+}
+/* MarketAI premium orange authentication background */
+.auth-page {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 82% 48%, rgba(255, 115, 0, 0.13), transparent 32%),
+    radial-gradient(ellipse at 90% 90%, rgba(180, 65, 0, 0.09), transparent 35%),
+    #0b0d14;
+}
+
+/* Glowing atom-style decoration */
+.auth-page::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 340px;
+  height: 340px;
+  right: 8%;
+  top: 50%;
+  transform: translateY(-50%) rotate(-25deg);
+  border: 1px solid rgba(255, 139, 48, 0.38);
+  border-radius: 50%;
+  box-shadow:
+    0 0 35px rgba(255, 115, 0, 0.10),
+    inset 0 0 35px rgba(255, 115, 0, 0.06);
+  background:
+    radial-gradient(circle at 50% 50%, #ff8a20 0 5%, transparent 6%),
+    radial-gradient(circle at 18% 50%, #ffad65 0 3px, transparent 5px),
+    radial-gradient(circle at 82% 50%, #ff7900 0 4px, transparent 6px);
+  opacity: 0.8;
+}
+
+/* Orange central sparkle */
+.auth-page::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 76px;
+  height: 76px;
+  right: calc(8% + 132px);
+  top: calc(50% - 38px);
+  background: #ff8617;
+  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+  filter: drop-shadow(0 0 20px #ff7900);
+  box-shadow: 0 0 45px rgba(255, 121, 0, 0.5);
+  opacity: 0.85;
+}
+
+.auth-card {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 760px) {
+  .auth-page::before {
+    width: 190px;
+    height: 190px;
+    right: -80px;
+    top: 12%;
+  }
+
+  .auth-page::after {
+    width: 42px;
+    height: 42px;
+    right: -5px;
+    top: calc(12% + 74px);
+  }
+}
+
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 82% 48%,
+      rgba(255, 115, 0, 0.28) 0%,
+      rgba(120, 48, 0, 0.17) 25%,
+      transparent 52%),
+    radial-gradient(ellipse at 15% 90%,
+      rgba(255, 121, 0, 0.08),
+      transparent 38%),
+    #08090d;
+}
+
+.auth-card {
+  position: relative;
+  z-index: 3;
+}
+
+.auth-brand-art {
+  position: absolute;
+  z-index: 1;
+  right: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(38vw, 510px);
+  pointer-events: none;
+}
+
+.auth-atom-logo {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0 35px rgba(255, 121, 0, .45));
+}
+
+@media (max-width: 850px) {
+  .auth-brand-art {
+    display: none;
+  }
+}
+
+/* Clean black and orange authentication background */
+
+.auth-page {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 100%,
+      rgba(255, 115, 0, 0.13) 0%,
+      transparent 48%
+    ),
+    linear-gradient(
+      135deg,
+      #080808 0%,
+      #100b08 50%,
+      #1b0d04 100%
+    ) !important;
+}
+
+/* Remove large decorative graphics */
+.auth-page::before,
+.auth-page::after {
+  display: none !important;
+  content: none !important;
+  background-image: none !important;
+}
+
+/* Keep the form card clean and visible */
+.auth-card {
+  position: relative;
+  z-index: 2;
+  background: #171a24;
+  border: 1px solid rgba(255, 125, 20, 0.18);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* Uniform MarketAI authentication background */
+.auth-page {
+  background: #0b0b0d !important;
+  background-image: none !important;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-page::before,
+.auth-page::after {
+  display: none !important;
+  background: none !important;
+  content: none !important;
+}
+
+/* Authentication card */
+.auth-card {
+  background: #17191f !important;
+  border: 1px solid rgba(255, 119, 0, 0.2) !important;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45) !important;
+}
+
+/* Hide large decorative orbit logo */
+.auth-page svg {
+  display: none !important;
+}
+
+/* Keep the small MarketAI logo inside the card */
+.auth-page .auth-brand-icon svg {
+  display: block !important;
+  visibility: visible !important;
+}
+
+/* Solid black background */
+.auth-page {
+  background: #0b0b0d !important;
+  background-image: none !important;
+}
+
+/* Premium MarketAI orange-black background */
+.auth-page {
+  background:
+    radial-gradient(
+      ellipse at 0% 0%,
+      rgba(255, 115, 0, 0.13),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(255, 115, 0, 0.13),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 0% 100%,
+      rgba(255, 115, 0, 0.16),
+      transparent 42%
+    ),
+    radial-gradient(
+      ellipse at 100% 100%,
+      rgba(255, 115, 0, 0.16),
+      transparent 42%
+    ),
+    radial-gradient(
+      ellipse at 50% 50%,
+      rgba(255, 115, 0, 0.035),
+      transparent 55%
+    ),
+    #0b0b0d !important;
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+}
